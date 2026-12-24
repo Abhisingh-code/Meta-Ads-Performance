@@ -2,7 +2,7 @@
 
 ### Dashboard Link
 
-[View the dashboard](Dashboard-Screenshots/dashboard.jpg)
+[View both dashboard screenshots](#report-snapshot)
 
 ## Problem Statement
 
@@ -40,10 +40,13 @@ Format both measures as percentages. The export aggregates events after joining 
 
 ## Report Snapshot
 
-- [**Facebook performance**](Dashboard-Screenshots/dashboard.jpg)
-- **Instagram performance**
+### 1. Facebook Ad Performance
 
-![Facebook performance dashboard](Dashboard-Screenshots/dashboard.jpg)
+![Facebook campaign dashboard showing 216K impressions, an 11.76% click-through rate and engagement trends](Dashboard-Screenshots/01-facebook-ad-performance.webp)
+
+### 2. Instagram Ad Performance
+
+![Instagram campaign dashboard showing 124K impressions, an 11.86% click-through rate and 708 purchases](Dashboard-Screenshots/02-instagram-ad-performance.webp)
 
 ## Insights
 
@@ -63,7 +66,7 @@ Instagram led on click-through rate by **0.10 percentage points**. Facebook led 
 ## Project Files
 
 - [`Datasets/`](Datasets/) — Campaigns and aggregated event counts
-- [`Dashboard-Screenshots/`](Dashboard-Screenshots/) — Dashboard preview
+- [`Dashboard-Screenshots/`](Dashboard-Screenshots/) — Two Power BI dashboard screenshots
 
 ### Author
 
