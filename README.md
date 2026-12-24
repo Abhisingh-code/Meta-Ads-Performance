@@ -1,49 +1,28 @@
-# 📣 Meta Ad Performance Analysis | Power BI
+# Meta Ad Performance Analysis
 
-I compared **Facebook and Instagram** campaigns to see which platform attracted clicks and which recorded more purchases per click.
+### Dashboard Link
 
-### 📊 Project Overview
+[View the dashboard](Dashboard-Screenshots/dashboard.jpg)
 
-- **48 campaigns** across **4 ad formats**
-- **339,812 impressions** | **40,079 clicks** | **2,031 purchases**
-- **11.76%** Facebook click-through rate | **11.86%** Instagram click-through rate
+## Problem Statement
 
-### 🛠️ Tools & Skills
+Which platform attracted more clicks per impression, and which recorded more purchases per click?
+
+I compared Facebook and Instagram across 48 campaigns using click-through rate and purchases per click.
 
 **Power BI | DAX | Data Modeling | Campaign Analysis | Data Visualization**
 
-### 🔧 Key Work Performed
+### Steps followed
 
-- **Data preparation** — Matched each event to its ad, platform and campaign.
-- **KPI development** — Used DAX to divide total clicks by impressions and purchases by clicks for each selection.
-- **Dashboard design** — Added campaign, demographic and time filters to compare audiences and ad formats.
-- **Funnel analysis** — Facebook recorded **5.21 purchases per 100 clicks**, compared with **4.82** on Instagram.
+- **Step 1.** Matched each event to its ad, platform and campaign.
 
-### 📌 Dashboard Pages
+- **Step 2.** Used DAX to divide total clicks by impressions and purchases by clicks for each selection.
 
-- [**Facebook performance**](Dashboard-Screenshots/dashboard.jpg)
-- **Instagram performance**
+- **Step 3.** Added campaign, demographic and time filters to compare audiences and ad formats.
 
-### 📂 Project Files
+**How to check the result**
 
-- [`Datasets/`](Datasets/) — Campaigns and aggregated event counts
-- [`Dashboard-Screenshots/`](Dashboard-Screenshots/) — Dashboard preview
-
-### 💡 Platform Comparison
-
-| Platform | Impressions | Clicks | Purchases | Click-through rate | Purchases per click |
-|---|---:|---:|---:|---:|---:|
-| Facebook | 215,972 | 25,389 | 1,323 | 11.76% | 5.21% |
-| Instagram | 123,840 | 14,690 | 708 | 11.86% | 4.82% |
-
-Instagram led on click-through rate by **0.10 percentage points**. Facebook led on purchases per click by **0.39 percentage points**. Comparing the same creative and audience on each platform would help isolate the effect of platform choice.
-
-<details>
-<summary>View dashboard preview</summary>
-
-![Facebook performance dashboard](Dashboard-Screenshots/dashboard.jpg)
-
-</details>
+Check the totals against the **4,284 rows** in the public segment export. Calculate each rate from aggregate counts so smaller segments do not receive extra weight.
 
 <details>
 <summary>Reproduce the comparison in Power BI</summary>
@@ -59,7 +38,34 @@ Format both measures as percentages. The export aggregates events after joining 
 
 </details>
 
-### 👤 Author
+## Report Snapshot
+
+- [**Facebook performance**](Dashboard-Screenshots/dashboard.jpg)
+- **Instagram performance**
+
+![Facebook performance dashboard](Dashboard-Screenshots/dashboard.jpg)
+
+## Insights
+
+### [1] Campaign activity
+
+Across **48 campaigns** and **four formats**, the data contains **339,812 impressions**, **40,079 clicks** and **2,031 purchases**.
+
+| Platform | Impressions | Clicks | Purchases | Click-through rate | Purchases per click |
+|---|---:|---:|---:|---:|---:|
+| Facebook | 215,972 | 25,389 | 1,323 | 11.76% | 5.21% |
+| Instagram | 123,840 | 14,690 | 708 | 11.86% | 4.82% |
+
+### [2] Clicks and purchases
+
+Instagram led on click-through rate by **0.10 percentage points**. Facebook led on purchases per click by **0.39 percentage points**. A comparison using the same creative and audience would help isolate the platform effect.
+
+## Project Files
+
+- [`Datasets/`](Datasets/) — Campaigns and aggregated event counts
+- [`Dashboard-Screenshots/`](Dashboard-Screenshots/) — Dashboard preview
+
+### Author
 
 **Abhishek Singh Janawa**
 
